@@ -13,7 +13,7 @@ The house in the guide is a sample, for ideas only. An engineer must make the re
 
 The skills shown in the videos. Each one is a ZIP file with plain text inside.
 
-- **Claude Skills: ஒரு முறை சொல்லிக் கொடுங்கள், போதும்** (Bank Reconciliation Skill): [download](https://github.com/kalakandandt-bot/zero-am-lab-guides/releases/download/claude-skills-video-1/bank-reconciliation.zip)
+- **Bank Reconciliation Skill for Claude** (from the video "Claude Skills: ஒரு முறை சொல்லிக் கொடுங்கள், போதும்"): [download](https://github.com/kalakandandt-bot/zero-am-lab-guides/releases/download/claude-skills-video-1/bank-reconciliation.zip)
 
 The company, amounts and names in the example are made up for learning. Read every file in a skill before you use it, and check the answer yourself before you use it for real accounts.
 
