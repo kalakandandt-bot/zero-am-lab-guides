@@ -9,4 +9,12 @@ See your dream home, walk inside it and change it before you build. The guide ha
 
 The house in the guide is a sample, for ideas only. An engineer must make the real plan before you build.
 
+## Claude Skills Masterclass in Tamil (Season 4)
+
+The skills shown in the videos. Each one is a ZIP file with plain text inside.
+
+- **Video 1, bank-reconciliation skill:** [download](https://github.com/kalakandandt-bot/zero-am-lab-guides/releases/download/claude-skills-video-1/bank-reconciliation.zip)
+
+The company, amounts and names in the example are made up for learning. Read every file in a skill before you use it, and check the answer yourself before you use it for real accounts.
+
 Stay focused, stay sound.
